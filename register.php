@@ -11,8 +11,8 @@
 
 
 <body>
-    <div class="form-box" id="registration-form">
-        <form action="">
+    <div class="form-box active" id="registration-form">
+        <form action="process_register.php" method="post">
             <h2>Register</h2>
             <input type="text" name="LastName" placeholder="Last Name" required>
             <input type="text" name="FirstName" placeholder="First Name" required>
@@ -40,11 +40,15 @@
 
 
             <input type="email" name="email" placeholder="Email" required>
-
-
-            <button type="submit">Next</button>
+            <input type="password" id="password" name="EnterPassword" placeholder="Enter password" required>
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm password" required>
+            <button type="submit" name="register">Register</button>
+            <p>Already have an Account? <a href="index.php">Log in here</a></p>
         </form>
     </div>
 
 
+
+
+    <script src="script.js"></script>
 </body>
